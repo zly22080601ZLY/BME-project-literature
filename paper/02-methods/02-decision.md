@@ -10,7 +10,7 @@
 σ_tau = sqrt(b̂² + (σ / sqrt(n))²)
 ```
 
-其中 `b̂` 是分型给出的偏倚上界（stable 1.0、delayed/advanced 1.5、low_amplitude 2.0、fragmented/mixed 3.0 h；未知分型按 3.0 h），`σ` 是单夜随机误差，`n` 是有效夜数。`b̂` 是 SET 保守上界，不是实测偏倚；`σ` 也不能通过多夜平均消除偏置。
+其中 `b̂` 是分型给出的偏倚上界（stable 1.0、delayed/advanced 1.5、low_amplitude 2.0、fragmented/mixed 3.0 h；未知分型按 3.0 h），`σ` 是单夜随机误差，`n` 是有效夜数。`b̂` 是 SET 保守上界，不是实测偏倚；`σ` 也不能通过多夜平均消除偏置。当前敏感性扫描中的 `σ_behavioral=1.45 h` 是 SET 占位假设，不是从 Mayer 等的 DLMO 预测 MAE 换算出的 SD。
 
 为把总误差换算成“PRC 峰顶还剩多少”，使用：
 
