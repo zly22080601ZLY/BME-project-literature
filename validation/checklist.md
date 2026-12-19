@@ -1,6 +1,6 @@
 # 敏感性与鲁棒性分析清单
 
-> 状态：2026-12-19 已完成敏感性第一轮、第二轮交互筛查与鲁棒性 R01–R07。详细结果见 `summary.md` 与各 CSV；本表保留最初清单口径。
+> 状态：2026-12-19 已完成方案内的敏感性第一轮、第二轮交互筛查与模拟压力测试 R01–R07（非真实实验）。详细结果见 `summary.md` 与各 CSV；本表保留最初清单口径。参数基线与扫描边界见 `paper/03-limitations.md` 第 3.2 节。
 
 ## 敏感性
 
@@ -30,4 +30,5 @@
 
 - 敏感性：`run_id, screen_id, case_id, parameter, baseline, value, sigma_tau, state, give_light, abstain, raw_target_h, target_h, dose_kedi_h, tau_h, mode, reason, notes`
 - 鲁棒性：`run_id, screen_id, stressor, level, case_id, replicate, sigma_tau, state, give_light, abstain, hard_violation, raw_target_h, target_h, dose_kedi_h, tau_h, mode, reason, notes`
+- 全部结果表共同的假设标注列：`analysis_scope`（方案内条件分析类型）、`calibration_status`（是否有外部标定）、`data_scope`（公开队列行为数据或合成热学病例；敏感性、有效夜数、缺夜等边界见列值）
 - 结果只写真实运行值；未运行填 `TODO`，不得补造。
