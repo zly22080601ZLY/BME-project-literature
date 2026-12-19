@@ -4,7 +4,7 @@ AD 居家光疗项目的文献与十页论文写作工作区。
 **只做文献、证据和论文文本；不放代码、原始数据、患者数据或 PDF 全文。**
 
 > 状态：2026-12-19 首轮初稿。十页论文的背景、方法（00–04）、局限性、创新点与总结已有初稿；`refs.bib` 与 `evidence.md` 已填入本轮引用的文献和查找记录。  
-> 本项目不宣称临床有效；敏感性与鲁棒性结果尚未运行，`validation/` 里的结果表仍为占位，未填写的数据一律保持 `TODO`。
+> 本项目不宣称临床有效；敏感性（第一轮 + 第二轮交互）与鲁棒性 R01–R07 已运行，结果在 `validation/`。详细数值以 CSV 为准。
 
 ## 十页论文结构
 
@@ -54,7 +54,7 @@ BME-project-literature/
 来源层：refs.bib
 证据层：evidence.md
 写作层：paper/
-验证占位层：validation/
+验证层：validation/
 ```
 
 - 来源层只存引用键，不存 PDF 全文；
@@ -73,9 +73,11 @@ BME-project-literature/
 - `paper/03-limitations.md`：数据、模型、系统和临床局限；高敏感参数；外部标定与临床验证计划。
 - `paper/04-innovations.md`：工程/决策框架创新，不写成“首次证明疗效”。
 - `paper/05-summary.md`：总结与研究边界。
-- `validation/checklist.md`：敏感性 + 鲁棒性待办清单（当前全部 `TODO`）。
-- `validation/sensitivity-results.csv`、`robustness-results.csv`：输出的原始结果表，只保留表头占位。
-- `validation/summary.md`：最终展示用汇总表（当前全部 `TODO`）。
+- `validation/checklist.md`：敏感性 + 鲁棒性清单（S01–S07、R01–R07 已运行）。
+- `validation/sensitivity-results.csv`、`sensitivity-results-round2.csv`：敏感性第一轮、第二轮交互明细。
+- `validation/sensitivity-summary.csv`、`sensitivity-summary-round2.csv`：两轮敏感性汇总。
+- `validation/robustness-results.csv`、`robustness-summary.csv`：鲁棒性逐行明细与汇总。
+- `validation/summary.md`：供报告引用的结果摘要与边界声明。
 
 ## 证据标记
 
@@ -106,8 +108,8 @@ BME-project-literature/
 - [x] 填充 `refs.bib`
 - [x] 填充 `evidence.md`
 - [x] 填写各章节正文初稿
-- [ ] 运行并填写敏感性结果
-- [ ] 运行并填写鲁棒性结果
+- [x] 运行并填写敏感性结果（第一轮 + 第二轮）
+- [x] 运行并填写鲁棒性结果
 - [ ] 合并导出十页论文
 
 ## 合并
