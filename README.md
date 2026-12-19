@@ -19,7 +19,7 @@ AD 居家光疗项目的方案、文献与十页论文写作工作区。
 | 2.1 | [00-overview.md](paper/02-methods/00-overview.md) | 总体架构 | 0.3 页 |
 | 2.2 | [01-sensing.md](paper/02-methods/01-sensing.md) | 感知层 | 1 页 |
 | 2.3 | [02-decision.md](paper/02-methods/02-decision.md) | 决策层（含误差预算、幅度损失、分型与稳定化模式） | 1.75–2 页 |
-| 2.4 | [03-caregiver.md](paper/02-methods/03-caregiver.md) | 照护者层 | 0.5 页 |
+| 2.4 | [03-caregiver.md](paper/02-methods/03-caregiver.md) | 照护者层：两项日常确认、目标起床时间协商 | 0.75 页 |
 | 2.5 | [04-execution.md](paper/02-methods/04-execution.md) | 执行层 | 0.5 页 |
 | 3 | [paper/03-limitations.md](paper/03-limitations.md) | 方案边界、局限、参数敏感性，以及后续改进方案（3.4 节） | 2–2.5 页 |
 | 4 | [paper/04-innovations.md](paper/04-innovations.md) | 相对已有工作的定位与创新点 | 0.8–1 页 |
