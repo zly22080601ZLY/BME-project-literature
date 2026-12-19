@@ -18,7 +18,7 @@ AD 居家光疗项目的方案、文献与十页论文写作工作区。
 | 2.4 | [03-caregiver.md](paper/02-methods/03-caregiver.md) | 照护者层 | 0.5 页 |
 | 2.5 | [04-execution.md](paper/02-methods/04-execution.md) | 执行层 | 0.5 页 |
 | 3 | [paper/03-limitations.md](paper/03-limitations.md) | 方案边界、局限、参数敏感性，以及后续改进方案（3.4 节） | 2–2.5 页 |
-| 4 | [paper/04-innovations.md](paper/04-innovations.md) | 创新点 | 0.5 页 |
+| 4 | [paper/04-innovations.md](paper/04-innovations.md) | 相对已有工作的定位与创新点 | 0.8–1 页 |
 | 5 | [paper/05-summary.md](paper/05-summary.md) | 总结 | 0.4–0.5 页 |
 
 实际调用顺序：**感知层 → 决策层 → 照护者层 → 执行层**。照护者确认是决策与执行之间的门，不是最后一步。
@@ -75,7 +75,7 @@ BME-project-literature/
   - `02-decision.md` 内包含 `σ_tau`、幅度损失和状态阈值；
   - 敏感性/鲁棒性扫描的详细结果写到 `validation/`，正文只引用结论和图。
 - `paper/03-limitations.md`：数据、模型、系统和临床局限；参数来源、基线与扫描边界；3.4 节的后续改进方案、标定优先级、停止规则与分阶段验证设计。
-- `paper/04-innovations.md`：工程/决策框架创新，不写成“首次证明疗效”。
+- `paper/04-innovations.md`：相对已有工作的定位、比较表与工程/决策框架创新，不写成“首次证明疗效”。
 - `paper/05-summary.md`：总结与研究边界。
 - `validation/checklist.md`：方案内敏感性与模拟压力测试清单（S01–S07、R01–R07 已完成）。
 - `validation/sensitivity-results.csv`、`sensitivity-results-round2.csv`：敏感性第一轮、第二轮交互明细。

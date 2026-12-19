@@ -18,14 +18,17 @@
 | `gradisar2004` | Gradisar & Lack 2004 | 实验；14 名健康年轻人 | “finger temperature preceded core temperature by 3 h (r = −0.22)” | 手指温度与核心温度的相位关系；支持温度作为相位代理的方向 | 相关不是因果；不是 DPG—CBTmin 的 Δ1/Δ2 标定 | 2.1 |
 | `blessing2026` | Blessing 2026 | 综述；AD 体温调节 | 摘要要点：AD 早期体温调节神经元有 tau 病理，晚期可见核心体温节律异常；自然条件下人的精确体温节律仍待建立 | AD 体温调节通路可能受损；温度通道在 AD 中不能默认可靠 | 不提供 DPG 或 Δ1/Δ2 的数值标定 | 1.1、3.2 |
 | `singh2026` | Singh et al. 2026 | 综述；AD 昼夜节律与时间治疗 | 摘要要点：AD 与昼夜节律/睡眠—觉醒紊乱相关；时钟基因、氧化应激、神经炎症、胶质和蛋白质稳态存在相互作用；多数分子证据来自动物/细胞 | AD 节律障碍的分子与系统机制框架；生物背景 | 综述存在机制推测；不能作为临床疗效证据 | 1.1 |
-| `cespedes2025` | Céspedes Gómez et al. 2025 | 数据描述；RESILIENT | “73 older adult participants living with multiple long-term conditions”；纳入年龄 ≥65 且至少两种增加痴呆风险的慢性病 | 当前真实数据的来源和字段范围；可作可行性验证 | 无 AD 临床诊断字段，不是 AD 临床队列；无 DLMO/真实皮温 | 1.4、2.1 |
+| `cespedes2025` | Céspedes Gómez et al. 2025 | 数据描述；RESILIENT | “73 older adult participants living with multiple long-term conditions”；纳入年龄 ≥65 且至少两种增加痴呆风险的慢性病 | 当前真实数据的来源和字段范围；可作可行性验证 | 无 AD 临床诊断字段，不是 AD 临床队列；无 DLMO/真实皮温 | 1.5、2.1 |
+| `paniccia2024` | Paniccia et al. 2024（会议摘要） | 随机对照会议摘要；轮班工作障碍，n=21（个体化 14，对照 7） | “Personalized light schedules were based on estimates of dim light melatonin onset (DLMO) derived from mathematical modeling of data collected via an Apple Watch.” | 说明“个体化光疗”已有先例：轮班作业中探索了基于可穿戴估计 DLMO 的时点安排 | 仅为会议摘要；轮班作业而非 AD/居家；不提供偏倚扫描、弃权和照护者确认；不能证明本方案有效 | 4.1 |
+| `seo2026` | Seo et al. 2026 | 单臂可行性；成人失眠；6 周 | 摘要要点：数字治疗用可穿戴与光传感数据进行闭环昼夜节律指导，每日建议包括稳定起床时间、晨间光照和日间活动 | 说明可穿戴/光传感驱动的闭环 coaching 已有早期探索，不能把“闭环”本身当首创 | 不是基于 CBTmin 的给光时点/剂量决策；非 AD；单臂可行性，不能证明疗效；无未知偏倚的安全门 | 4.1 |
 
 ## 检索记录
 
 - **日期**：2026-12-19。
 - **来源**：PubMed / PMC、Nature Scientific Data 页面、PLOS Biology、期刊官网、NSF Public Access Repository，以及原项目 `docs/10-literature/refs.bib` 与摘要记录。
 - **检索词**：Alzheimer's disease circadian rhythm SCN; light therapy dementia meta-analysis; actigraphy DLMO older adults; skin temperature CBTmin; thermoregulation Alzheimer's disease; circadian chronotherapy Alzheimer's。
-- **说明**：本轮核对的是支撑十页初稿的 15 个引用键；未逐字引用的条目仅按摘要/题录记录，并在“原文摘录或摘要要点”栏标明。后续若引用更精确的数值或原句，须补核全文页码。
+- **补充（2026-12-19）**：为定位创新点，检索 personalized light therapy shift work、closed-loop circadian coaching 等词，新增 `paniccia2024` 与 `seo2026` 两条相关工作。两条均按摘要/检索页记录，尚需补核全文页码。
+- **说明**：当前核对的是支撑方案的 17 个引用键；未逐字引用的条目仅按摘要/题录记录，并在“原文摘录或摘要要点”栏标明。后续若引用更精确的数值或原句，须补核全文页码。
 
 ## 待补核验
 
@@ -33,3 +36,4 @@
 - `khalsa2003`、`mayer2025`：关键结论已核摘要/要点，但精确数值及误差定义需回原文 Results 与图注。
 - `brown2022`：睡前 3 h 的 EDI 建议与“光脉冲结束距就寝 3 h”的项目排程规则必须分开引用。
 - `cespedes2025`：当前数据 73 人是社区老年人、无 AD 临床诊断；如后续改用其他队列，需同步更新本文献表与背景。
+- `paniccia2024`、`seo2026`：目前仅据会议摘要/单臂可行性摘要定位相关工作，需补核全文、样本与具体干预细节后再引用精确数值。
