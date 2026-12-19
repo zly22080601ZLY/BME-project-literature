@@ -17,10 +17,9 @@ AD 居家光疗项目的方案、文献与十页论文写作工作区。
 | 2.3 | [02-decision.md](paper/02-methods/02-decision.md) | 决策层（含误差预算与幅度损失） | 1.5 页 |
 | 2.4 | [03-caregiver.md](paper/02-methods/03-caregiver.md) | 照护者层 | 0.5 页 |
 | 2.5 | [04-execution.md](paper/02-methods/04-execution.md) | 执行层 | 0.5 页 |
-| 3 | [paper/03-limitations.md](paper/03-limitations.md) | 局限性、敏感性高的参数、后续临床验证 | 1–1.5 页 |
+| 3 | [paper/03-limitations.md](paper/03-limitations.md) | 方案边界、局限、参数敏感性，以及后续改进方案（3.4 节） | 2–2.5 页 |
 | 4 | [paper/04-innovations.md](paper/04-innovations.md) | 创新点 | 0.5 页 |
-| 5 | [paper/05-future-improvements.md](paper/05-future-improvements.md) | 后续改进方案：由两轮敏感性与鲁棒性结果导出的标定、规则修订和验证方法 | 0.8–1 页 |
-| 6 | [paper/06-summary.md](paper/06-summary.md) | 总结 | 0.4–0.5 页 |
+| 5 | [paper/05-summary.md](paper/05-summary.md) | 总结 | 0.4–0.5 页 |
 
 实际调用顺序：**感知层 → 决策层 → 照护者层 → 执行层**。照护者确认是决策与执行之间的门，不是最后一步。
 
@@ -41,8 +40,7 @@ BME-project-literature/
 │  │  └─ 04-execution.md
 │  ├─ 03-limitations.md
 │  ├─ 04-innovations.md
-│  ├─ 05-future-improvements.md
-│  └─ 06-summary.md
+│  └─ 05-summary.md
 └─ validation/
    ├─ checklist.md
    ├─ sensitivity-results.csv
@@ -76,10 +74,9 @@ BME-project-literature/
 - `paper/02-methods/`：方法总览及四层。
   - `02-decision.md` 内包含 `σ_tau`、幅度损失和状态阈值；
   - 敏感性/鲁棒性扫描的详细结果写到 `validation/`，正文只引用结论和图。
-- `paper/03-limitations.md`：数据、模型、系统和临床局限；参数来源、基线与扫描边界；外部标定与临床验证方向。
+- `paper/03-limitations.md`：数据、模型、系统和临床局限；参数来源、基线与扫描边界；3.4 节的后续改进方案、标定优先级、停止规则与分阶段验证设计。
 - `paper/04-innovations.md`：工程/决策框架创新，不写成“首次证明疗效”。
-- `paper/05-future-improvements.md`：由方案内敏感性与模拟压力测试结果导出的后续改进方法、标定优先级、停止规则与分阶段验证设计。
-- `paper/06-summary.md`：总结与研究边界。
+- `paper/05-summary.md`：总结与研究边界。
 - `validation/checklist.md`：方案内敏感性与模拟压力测试清单（S01–S07、R01–R07 已完成）。
 - `validation/sensitivity-results.csv`、`sensitivity-results-round2.csv`：敏感性第一轮、第二轮交互明细。
 - `validation/sensitivity-summary.csv`、`sensitivity-summary-round2.csv`：两轮敏感性汇总。
@@ -132,6 +129,5 @@ paper/02-methods/03-caregiver.md
 paper/02-methods/04-execution.md
 paper/03-limitations.md
 paper/04-innovations.md
-paper/05-future-improvements.md
-paper/06-summary.md
+paper/05-summary.md
 ```
